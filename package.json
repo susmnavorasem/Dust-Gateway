@@ -1,0 +1,13 @@
+{
+  "name": "dust-cli-gateway",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "OpenAI-compatible proxy over Dust CLI",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@dust-tt/dust-cli": "0.4.5"
+  }
+}

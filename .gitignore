@@ -1,0 +1,23 @@
+﻿# Runtime state (contains real conversation-thread data)
+state.json
+
+# Logs
+*.log
+*.out.log
+*.err.log
+
+# Dependencies
+node_modules/
+
+# .NET build artifacts
+bin/
+obj/
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/

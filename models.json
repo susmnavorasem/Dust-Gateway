@@ -1,0 +1,83 @@
+[
+  {
+    "id": "dust",
+    "agentSid": "dust",
+    "name": "Dust CLI Default Agent",
+    "context": 200000,
+    "output": 64000,
+    "tool_call": true,
+    "reasoning": true
+  },
+  {
+    "id": "help",
+    "agentSid": "helper",
+    "name": "Dust CLI Help Agent",
+    "context": 200000,
+    "output": 32000,
+    "tool_call": true,
+    "reasoning": false
+  },
+  {
+    "id": "gpt5.5",
+    "agentSid": "gpt-5",
+    "name": "Dust CLI GPT 5.5",
+    "context": 1000000,
+    "output": 64000,
+    "tool_call": true,
+    "reasoning": true
+  },
+  {
+    "id": "gpt5.5-thinking",
+    "agentSid": "gpt-5-thinking",
+    "name": "Dust CLI GPT 5.5 Thinking",
+    "context": 1000000,
+    "output": 64000,
+    "tool_call": true,
+    "reasoning": true
+  },
+  {
+    "id": "gpt5-mini",
+    "agentSid": "gpt-5-mini",
+    "name": "Dust CLI GPT 5 Mini",
+    "context": 1000000,
+    "output": 64000,
+    "tool_call": true,
+    "reasoning": true
+  },
+  {
+    "id": "claude-haiku",
+    "agentSid": "claude-4.5-haiku",
+    "name": "Dust CLI Claude Haiku",
+    "context": 200000,
+    "output": 64000,
+    "tool_call": true,
+    "reasoning": true
+  },
+  {
+    "id": "claude-sonnet",
+    "agentSid": "claude-4.5-sonnet",
+    "name": "Dust CLI Claude Sonnet",
+    "context": 200000,
+    "output": 64000,
+    "tool_call": true,
+    "reasoning": true
+  },
+  {
+    "id": "gemini-pro",
+    "agentSid": "gemini-pro",
+    "name": "Dust CLI Gemini Pro",
+    "context": 1000000,
+    "output": 64000,
+    "tool_call": true,
+    "reasoning": true
+  },
+  {
+    "id": "mistral",
+    "agentSid": "mistral-large",
+    "name": "Dust CLI Mistral",
+    "context": 256000,
+    "output": 64000,
+    "tool_call": true,
+    "reasoning": false
+  }
+]
