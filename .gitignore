@@ -1,4 +1,4 @@
-﻿# Runtime state (contains real conversation-thread data)
+# Runtime state (contains real conversation-thread data)
 state.json
 
 # Logs
@@ -13,6 +13,12 @@ node_modules/
 bin/
 obj/
 .vs/
+
+# Secrets & environment
+.env
+.env.*
+*.local
+secrets/
 
 # OS
 .DS_Store
